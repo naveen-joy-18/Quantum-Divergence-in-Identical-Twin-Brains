@@ -1,0 +1,29 @@
+{
+  "brain_id": "brain2",
+  "age_cycles": 0,
+  "consciousness_level": 0.8,
+  "current_emotion": "neutral",
+  "neurotransmitters": {
+    "dopamine": 0.5,
+    "serotonin": 0.5,
+    "norepinephrine": 0.5,
+    "acetylcholine": 0.5,
+    "gaba": 0.5,
+    "glutamate": 0.5
+  },
+  "active_goals": [],
+  "memory_count": {
+    "short_term": 0,
+    "long_term": 0
+  },
+  "skills": [],
+  "habits": 0,
+  "homeostasis": {
+    "hunger": 0.0,
+    "thirst": 0.0,
+    "sleep_drive": 0.0,
+    "temperature_regulation": 37.0,
+    "circadian_rhythm": 0
+  },
+  "total_experiences": 0
+}

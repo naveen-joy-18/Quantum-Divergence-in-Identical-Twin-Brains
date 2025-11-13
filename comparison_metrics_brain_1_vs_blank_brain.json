@@ -1,0 +1,238 @@
+{
+  "overall_similarity": 100.0,
+  "accuracy": 100.0,
+  "auc": 1.0,
+  "perfect_component_matches": 8,
+  "total_components": 8,
+  "standard_deviation": 0.0,
+  "confidence_interval_95": 0.0,
+  "component_scores": {
+    "memory": {
+      "component": "Memory System",
+      "sub_metrics": {
+        "short_term_memory": {
+          "brain1_count": 20,
+          "brain2_count": 20,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "long_term_memory": {
+          "brain1_count": 30,
+          "brain2_count": 30,
+          "count_accuracy": 100.0,
+          "content_similarity": 100.0,
+          "perfect_match": true
+        },
+        "episodic_memory": {
+          "brain1_count": 15,
+          "brain2_count": 15,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "spatial_memory": {
+          "brain1_locations": 3,
+          "brain2_locations": 3,
+          "accuracy": 100.0,
+          "perfect_match": true
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "skills": {
+      "component": "Skills",
+      "sub_metrics": {
+        "skill_count": {
+          "brain1": 5,
+          "brain2": 5,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "skill_names": {
+          "common_skills": 5,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "proficiency": {
+          "similarity": 100.0,
+          "common_skills_analyzed": 5
+        },
+        "balance_control": {
+          "brain1": 0.5,
+          "brain2": 0.5,
+          "similarity": 100.0
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "emotional": {
+      "component": "Emotional Intelligence",
+      "sub_metrics": {
+        "current_emotion": {
+          "brain1": "proud",
+          "brain2": "proud",
+          "match": true,
+          "accuracy": 100.0
+        },
+        "emotion_intensity": {
+          "brain1": 0.85,
+          "brain2": 0.85,
+          "similarity": 100.0
+        },
+        "emotional_memories": {
+          "brain1_count": 10,
+          "brain2_count": 10,
+          "accuracy": 100.0
+        },
+        "emotional_diversity": {
+          "brain1_unique": 5,
+          "brain2_unique": 5,
+          "similarity": 100.0
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "habits": {
+      "component": "Habits",
+      "sub_metrics": {
+        "habit_count": {
+          "brain1": 13,
+          "brain2": 13,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "habit_actions": {
+          "common_actions": 13,
+          "accuracy": 100.0
+        },
+        "habit_strength": {
+          "similarity": 100.0,
+          "habits_compared": 13
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "personality": {
+      "component": "Personality",
+      "sub_metrics": {
+        "trait_count": {
+          "brain1": 7,
+          "brain2": 7,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "trait_names": {
+          "common_traits": 7,
+          "accuracy": 100.0,
+          "perfect_match": true
+        },
+        "trait_values": {
+          "similarity": 100.0,
+          "traits_compared": 7
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "consciousness": {
+      "component": "Consciousness",
+      "sub_metrics": {
+        "awareness_level": {
+          "brain1": 0.8,
+          "brain2": 0.8,
+          "similarity": 100.0
+        },
+        "self_awareness": {
+          "brain1": true,
+          "brain2": true,
+          "match": true,
+          "accuracy": 100.0
+        },
+        "thoughts": {
+          "brain1": 16,
+          "brain2": 16,
+          "accuracy": 100.0
+        },
+        "goals": {
+          "brain1": 3,
+          "brain2": 3,
+          "accuracy": 100.0
+        },
+        "impulse_control": {
+          "brain1": 0.7,
+          "brain2": 0.7,
+          "similarity": 100.0
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "neurotransmitters": {
+      "component": "Neurotransmitters",
+      "sub_metrics": {
+        "dopamine": {
+          "brain1": 1.72,
+          "brain2": 1.72,
+          "similarity": 100.0,
+          "perfect_match": true
+        },
+        "serotonin": {
+          "brain1": 0.7,
+          "brain2": 0.7,
+          "similarity": 100.0,
+          "perfect_match": true
+        },
+        "norepinephrine": {
+          "brain1": 0.5,
+          "brain2": 0.5,
+          "similarity": 100.0,
+          "perfect_match": true
+        },
+        "acetylcholine": {
+          "brain1": 1.2,
+          "brain2": 1.2,
+          "similarity": 100.0,
+          "perfect_match": true
+        },
+        "gaba": {
+          "brain1": 0.5,
+          "brain2": 0.5,
+          "similarity": 100.0,
+          "perfect_match": true
+        },
+        "glutamate": {
+          "brain1": 0.5,
+          "brain2": 0.5,
+          "similarity": 100.0,
+          "perfect_match": true
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    },
+    "neural_network": {
+      "component": "Neural Network",
+      "sub_metrics": {
+        "synaptic_weights": {
+          "correlation": 1.0,
+          "correlation_percentage": 100.0,
+          "mse": 0.0,
+          "mse_similarity": 100.0
+        },
+        "plasticity_rate": {
+          "brain1": 0.05,
+          "brain2": 0.05,
+          "similarity": 100.0
+        }
+      },
+      "overall_similarity": 100.0,
+      "perfect_match": true
+    }
+  },
+  "brain1_id": "brain_1",
+  "brain2_id": "blank_brain",
+  "comparison_timestamp": "2025-10-16T09:24:27.266192"
+}

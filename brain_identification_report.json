@@ -1,0 +1,156 @@
+{
+  "scan_date": "2025-10-16T09:23:33.954671",
+  "total_brains": 3,
+  "trained_brains": [
+    {
+      "id": "brain_1",
+      "score": 100,
+      "details": {
+        "total_memories": 50,
+        "long_term_memories": 30,
+        "short_term_memories": 20,
+        "skills_learned": 5,
+        "skill_names": [
+          "logical_reasoning",
+          "pattern_recognition",
+          "communication",
+          "creativity",
+          "memory_recall"
+        ],
+        "habits_formed": 13,
+        "personality_traits": 7,
+        "emotional_memories": 10,
+        "language_items": 10,
+        "decisions_made": 3,
+        "problems_solved": 4,
+        "awareness_level": 0.8,
+        "self_awareness": true,
+        "age_cycles": 0,
+        "total_experiences": 0
+      }
+    },
+    {
+      "id": "brain2",
+      "score": 4,
+      "details": {
+        "total_memories": 0,
+        "long_term_memories": 0,
+        "short_term_memories": 0,
+        "skills_learned": 0,
+        "skill_names": [],
+        "habits_formed": 0,
+        "personality_traits": 2,
+        "emotional_memories": 0,
+        "language_items": 0,
+        "decisions_made": 0,
+        "problems_solved": 0,
+        "awareness_level": 0.8,
+        "self_awareness": true,
+        "age_cycles": 0,
+        "total_experiences": 0
+      }
+    }
+  ],
+  "blank_brains": [
+    {
+      "id": "blank_brain",
+      "details": {
+        "total_memories": 0,
+        "long_term_memories": 0,
+        "short_term_memories": 0,
+        "skills_learned": 0,
+        "skill_names": [],
+        "habits_formed": 0,
+        "personality_traits": 0,
+        "emotional_memories": 0,
+        "language_items": 0,
+        "decisions_made": 0,
+        "problems_solved": 0,
+        "awareness_level": 0.0,
+        "self_awareness": false,
+        "age_cycles": 0,
+        "total_experiences": 0
+      }
+    }
+  ],
+  "all_analyses": [
+    {
+      "brain_id": "blank_brain",
+      "is_trained": false,
+      "is_blank": true,
+      "score": 0,
+      "details": {
+        "total_memories": 0,
+        "long_term_memories": 0,
+        "short_term_memories": 0,
+        "skills_learned": 0,
+        "skill_names": [],
+        "habits_formed": 0,
+        "personality_traits": 0,
+        "emotional_memories": 0,
+        "language_items": 0,
+        "decisions_made": 0,
+        "problems_solved": 0,
+        "awareness_level": 0.0,
+        "self_awareness": false,
+        "age_cycles": 0,
+        "total_experiences": 0
+      },
+      "category": "BLANK BRAIN"
+    },
+    {
+      "brain_id": "brain2",
+      "is_trained": true,
+      "is_blank": false,
+      "score": 4,
+      "details": {
+        "total_memories": 0,
+        "long_term_memories": 0,
+        "short_term_memories": 0,
+        "skills_learned": 0,
+        "skill_names": [],
+        "habits_formed": 0,
+        "personality_traits": 2,
+        "emotional_memories": 0,
+        "language_items": 0,
+        "decisions_made": 0,
+        "problems_solved": 0,
+        "awareness_level": 0.8,
+        "self_awareness": true,
+        "age_cycles": 0,
+        "total_experiences": 0
+      },
+      "category": "PARTIALLY TRAINED"
+    },
+    {
+      "brain_id": "brain_1",
+      "is_trained": true,
+      "is_blank": false,
+      "score": 100,
+      "details": {
+        "total_memories": 50,
+        "long_term_memories": 30,
+        "short_term_memories": 20,
+        "skills_learned": 5,
+        "skill_names": [
+          "logical_reasoning",
+          "pattern_recognition",
+          "communication",
+          "creativity",
+          "memory_recall"
+        ],
+        "habits_formed": 13,
+        "personality_traits": 7,
+        "emotional_memories": 10,
+        "language_items": 10,
+        "decisions_made": 3,
+        "problems_solved": 4,
+        "awareness_level": 0.8,
+        "self_awareness": true,
+        "age_cycles": 0,
+        "total_experiences": 0
+      },
+      "category": "TRAINED BRAIN"
+    }
+  ]
+}

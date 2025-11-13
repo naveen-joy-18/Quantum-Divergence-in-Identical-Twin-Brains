@@ -1,0 +1,257 @@
+====================================================================================================
+BRAIN COMPARISON DETAILED REPORT
+====================================================================================================
+
+Brain 1: brain_1
+Brain 2: blank_brain
+Comparison Date: 2025-10-16 09:24:27
+
+====================================================================================================
+SUMMARY METRICS
+====================================================================================================
+
+Overall Similarity:     100.00%
+Accuracy:               100.00%
+AUC Score:              1.0000
+Perfect Matches:        8/8
+Standard Deviation:     0.00%
+95% Confidence:         ±0.00%
+
+====================================================================================================
+COMPONENT-BY-COMPONENT ANALYSIS
+====================================================================================================
+
+MEMORY
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  short_term_memory:
+    brain1_count: 20
+    brain2_count: 20
+    accuracy: 100.0
+    perfect_match: True
+
+  long_term_memory:
+    brain1_count: 30
+    brain2_count: 30
+    count_accuracy: 100.0
+    content_similarity: 100.0
+    perfect_match: True
+
+  episodic_memory:
+    brain1_count: 15
+    brain2_count: 15
+    accuracy: 100.0
+    perfect_match: True
+
+  spatial_memory:
+    brain1_locations: 3
+    brain2_locations: 3
+    accuracy: 100.0
+    perfect_match: True
+
+SKILLS
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  skill_count:
+    brain1: 5
+    brain2: 5
+    accuracy: 100.0
+    perfect_match: True
+
+  skill_names:
+    common_skills: 5
+    accuracy: 100.0
+    perfect_match: True
+
+  proficiency:
+    similarity: 100.0
+    common_skills_analyzed: 5
+
+  balance_control:
+    brain1: 0.5
+    brain2: 0.5
+    similarity: 100.0
+
+EMOTIONAL
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  current_emotion:
+    brain1: proud
+    brain2: proud
+    match: True
+    accuracy: 100.0
+
+  emotion_intensity:
+    brain1: 0.85
+    brain2: 0.85
+    similarity: 100.0
+
+  emotional_memories:
+    brain1_count: 10
+    brain2_count: 10
+    accuracy: 100.0
+
+  emotional_diversity:
+    brain1_unique: 5
+    brain2_unique: 5
+    similarity: 100.0
+
+HABITS
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  habit_count:
+    brain1: 13
+    brain2: 13
+    accuracy: 100.0
+    perfect_match: True
+
+  habit_actions:
+    common_actions: 13
+    accuracy: 100.0
+
+  habit_strength:
+    similarity: 100.0
+    habits_compared: 13
+
+PERSONALITY
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  trait_count:
+    brain1: 7
+    brain2: 7
+    accuracy: 100.0
+    perfect_match: True
+
+  trait_names:
+    common_traits: 7
+    accuracy: 100.0
+    perfect_match: True
+
+  trait_values:
+    similarity: 100.0
+    traits_compared: 7
+
+CONSCIOUSNESS
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  awareness_level:
+    brain1: 0.8
+    brain2: 0.8
+    similarity: 100.0
+
+  self_awareness:
+    brain1: True
+    brain2: True
+    match: True
+    accuracy: 100.0
+
+  thoughts:
+    brain1: 16
+    brain2: 16
+    accuracy: 100.0
+
+  goals:
+    brain1: 3
+    brain2: 3
+    accuracy: 100.0
+
+  impulse_control:
+    brain1: 0.7
+    brain2: 0.7
+    similarity: 100.0
+
+NEUROTRANSMITTERS
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  dopamine:
+    brain1: 1.72
+    brain2: 1.72
+    similarity: 100.0
+    perfect_match: True
+
+  serotonin:
+    brain1: 0.7
+    brain2: 0.7
+    similarity: 100.0
+    perfect_match: True
+
+  norepinephrine:
+    brain1: 0.5
+    brain2: 0.5
+    similarity: 100.0
+    perfect_match: True
+
+  acetylcholine:
+    brain1: 1.2
+    brain2: 1.2
+    similarity: 100.0
+    perfect_match: True
+
+  gaba:
+    brain1: 0.5
+    brain2: 0.5
+    similarity: 100.0
+    perfect_match: True
+
+  glutamate:
+    brain1: 0.5
+    brain2: 0.5
+    similarity: 100.0
+    perfect_match: True
+
+NEURAL_NETWORK
+----------------------------------------------------------------------------------------------------
+Overall Similarity: 100.00%
+Perfect Match: YES ✓
+
+Sub-metrics:
+
+  synaptic_weights:
+    correlation: 1.0
+    correlation_percentage: 100.0
+    mse: 0.0
+    mse_similarity: 100.0
+
+  plasticity_rate:
+    brain1: 0.05
+    brain2: 0.05
+    similarity: 100.0
+
+====================================================================================================
+CONCLUSION
+====================================================================================================
+
+The brains are PERFECTLY ENTANGLED with near-identical states.
+
+The quantum entanglement achieved 100.0% accuracy
+across 8 major brain components.
+
+====================================================================================================

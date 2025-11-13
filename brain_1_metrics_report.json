@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "brain_id": "brain_1",
+    "test_date": "2025-10-16T09:19:49.258182",
+    "age_in_cycles": 0
+  },
+  "overall_metrics": {
+    "brain_id": "brain_1",
+    "test_date": "2025-10-16T09:19:49.258182",
+    "age_in_cycles": 0,
+    "overall_health": 69.8,
+    "performance_scores": {
+      "memory": 80.0,
+      "cognition": 83.0,
+      "emotional": 100,
+      "skills": 56.00000000000001,
+      "neurochemical": 0,
+      "homeostasis": 100.0
+    },
+    "recommendations": []
+  },
+  "detailed_tests": {
+    "memory_system": {
+      "short_term_capacity": 20,
+      "short_term_max": 20,
+      "long_term_count": 30,
+      "episodic_memories": 15,
+      "spatial_locations": 3,
+      "memory_efficiency": 100.0,
+      "recent_memories_sample": [
+        {
+          "content": "Learned skill: creativity",
+          "importance": 0.7328938536906325,
+          "emotion": "neutral"
+        },
+        {
+          "content": "Learned skill: memory_recall",
+          "importance": 0.7139209277602164,
+          "emotion": "neutral"
+        },
+        {
+          "content": "In achieving_goal, feel proud and celebrate and set new goals",
+          "importance": 0.707529566834078,
+          "emotion": "proud"
+        },
+        {
+          "content": "auditory input 'question_tone' means inquiry or confusion",
+          "importance": 0.963035086707808,
+          "emotion": "proud"
+        },
+        {
+          "content": "visual input 'green' means safe, go, or nature",
+          "importance": 0.7196819437109749,
+          "emotion": "proud"
+        }
+      ]
+    },
+    "emotional_intelligence": {
+      "current_emotion": "proud",
+      "emotion_intensity": 0.85,
+      "emotional_memories_count": 10,
+      "fear_responses": 0,
+      "pleasure_responses": 0,
+      "emotional_diversity": 5,
+      "emotion_distribution": {
+        "happy": 2,
+        "determined": 2,
+        "joy": 2,
+        "reflective": 2,
+        "proud": 2
+      },
+      "average_emotional_intensity": 0.77
+    },
+    "cognitive_abilities": {
+      "decisions_made": 3,
+      "problems_solved": 4,
+      "active_thoughts": 16,
+      "awareness_level": 0.8,
+      "working_memory_capacity": 7,
+      "working_memory_max": 7,
+      "active_goals": 3,
+      "impulse_control": 0.7,
+      "attention_focus": null,
+      "cognitive_efficiency": 83.0
+    },
+    "skill_proficiency": {
+      "total_skills": 5,
+      "skills_detail": {
+        "logical_reasoning": {
+          "proficiency": 0.57,
+          "practice_sessions": 8,
+          "status": "learning"
+        },
+        "pattern_recognition": {
+          "proficiency": 0.65,
+          "practice_sessions": 10,
+          "status": "learning"
+        },
+        "communication": {
+          "proficiency": 0.52,
+          "practice_sessions": 7,
+          "status": "learning"
+        },
+        "creativity": {
+          "proficiency": 0.61,
+          "practice_sessions": 9,
+          "status": "learning"
+        },
+        "memory_recall": {
+          "proficiency": 0.47,
+          "practice_sessions": 6,
+          "status": "learning"
+        }
+      },
+      "average_proficiency": 0.56,
+      "mastered_skills": 0,
+      "learning_skills": 5
+    },
+    "habit_formation": {
+      "total_habits": 13,
+      "habits_detail": [
+        {
+          "action": "practice_logical_reasoning",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.6
+        },
+        {
+          "action": "practice_pattern_recognition",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.6
+        },
+        {
+          "action": "practice_communication",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.6
+        },
+        {
+          "action": "practice_creativity",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.6
+        },
+        {
+          "action": "practice_memory_recall",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.6
+        },
+        {
+          "action": "morning_reflection",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.7
+        },
+        {
+          "action": "learning_session",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.8
+        },
+        {
+          "action": "memory_consolidation",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.75
+        },
+        {
+          "action": "gratitude_practice",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.85
+        },
+        {
+          "action": "self_assessment",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.7
+        },
+        {
+          "action": "In free_time, choose learn",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.3
+        },
+        {
+          "action": "In helping_someone, choose help",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.3
+        },
+        {
+          "action": "In facing_challenge, choose try_again",
+          "strength": 0.1,
+          "repetitions": 1,
+          "reward": 0.8
+        }
+      ],
+      "strong_habits": 0,
+      "weak_habits": 13,
+      "average_habit_strength": 0.1,
+      "total_repetitions": 13
+    },
+    "neurotransmitter_balance": {
+      "levels": {
+        "dopamine": 1.7200000000000004,
+        "serotonin": 0.7,
+        "norepinephrine": 0.5,
+        "acetylcholine": 1.2000000000000002,
+        "gaba": 0.5,
+        "glutamate": 0.5
+      },
+      "balance_score": 0,
+      "optimal_range": [
+        0.4,
+        0.6
+      ],
+      "imbalanced": [
+        "dopamine",
+        "serotonin",
+        "acetylcholine"
+      ]
+    },
+    "homeostasis": {
+      "hunger": 0.0,
+      "thirst": 0.0,
+      "sleep_drive": 0.0,
+      "temperature": 37.0,
+      "circadian_rhythm": 0,
+      "homeostasis_score": 100.0,
+      "needs_attention": []
+    },
+    "personality_traits": {
+      "traits": {
+        "openness": 0.92,
+        "conscientiousness": 0.8,
+        "curiosity": 0.9,
+        "empathy": 0.85,
+        "patience": 0.75,
+        "creativity": 0.8,
+        "resilience": 0.88
+      },
+      "trait_count": 7,
+      "average_trait_value": 0.84,
+      "dominant_traits": [
+        "openness",
+        "conscientiousness",
+        "curiosity",
+        "empathy",
+        "creativity",
+        "resilience"
+      ],
+      "developing_traits": []
+    },
+    "sensory_processing": {
+      "visual_inputs": 4,
+      "auditory_inputs": 2,
+      "sensory_buffer": 6,
+      "buffer_capacity": 10,
+      "language_comprehension": 10,
+      "spatial_awareness": 3,
+      "sensory_integration_score": 30.0
+    }
+  },
+  "brain_state": {
+    "brain_id": "brain_1",
+    "age_cycles": 0,
+    "consciousness_level": 0.8,
+    "current_emotion": "proud",
+    "neurotransmitters": {
+      "dopamine": 1.7200000000000004,
+      "serotonin": 0.7,
+      "norepinephrine": 0.5,
+      "acetylcholine": 1.2000000000000002,
+      "gaba": 0.5,
+      "glutamate": 0.5
+    },
+    "active_goals": [
+      "learning_session",
+      "memory_consolidation",
+      "gratitude_practice"
+    ],
+    "memory_count": {
+      "short_term": 20,
+      "long_term": 30
+    },
+    "skills": [
+      "logical_reasoning",
+      "pattern_recognition",
+      "communication",
+      "creativity",
+      "memory_recall"
+    ],
+    "habits": 13,
+    "homeostasis": {
+      "hunger": 0.0,
+      "thirst": 0.0,
+      "sleep_drive": 0.0,
+      "temperature_regulation": 37.0,
+      "circadian_rhythm": 0
+    }
+  }
+}

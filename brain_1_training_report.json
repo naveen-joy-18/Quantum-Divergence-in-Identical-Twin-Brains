@@ -1,0 +1,55 @@
+{
+  "training_date": "2025-10-16T09:19:40.396371",
+  "brain_id": "brain_1",
+  "training_sessions": 10,
+  "training_breakdown": {
+    "language": 1,
+    "facts": 1,
+    "skills": 1,
+    "emotions": 1,
+    "problem_solving": 1,
+    "personality": 1,
+    "spatial": 1,
+    "habits": 1,
+    "sensory": 1,
+    "decision_making": 1
+  },
+  "brain_state": {
+    "brain_id": "brain_1",
+    "age_cycles": 0,
+    "consciousness_level": 0.8,
+    "current_emotion": "proud",
+    "neurotransmitters": {
+      "dopamine": 1.7200000000000004,
+      "serotonin": 0.7,
+      "norepinephrine": 0.5,
+      "acetylcholine": 1.2000000000000002,
+      "gaba": 0.5,
+      "glutamate": 0.5
+    },
+    "active_goals": [
+      "learning_session",
+      "memory_consolidation",
+      "gratitude_practice"
+    ],
+    "memory_count": {
+      "short_term": 20,
+      "long_term": 30
+    },
+    "skills": [
+      "logical_reasoning",
+      "pattern_recognition",
+      "communication",
+      "creativity",
+      "memory_recall"
+    ],
+    "habits": 13,
+    "homeostasis": {
+      "hunger": 0.0,
+      "thirst": 0.0,
+      "sleep_drive": 0.0,
+      "temperature_regulation": 37.0,
+      "circadian_rhythm": 0
+    }
+  }
+}
